@@ -1,5 +1,25 @@
 [
   {
+    "Accession": "GSE283508",
+    "Title": "The Aggregates of Mesenchymal stromal cell pre-activated with IL-6 and E/N-cadherin Enhanced Therapeutic Efficacy in Bleomycin-induced Skin Fibrosis",
+    "Organism": "Homo sapiens",
+    "Data_Type": "bulk RNA-seq",
+    "Sample_Count": 9,
+    "Platform": "29480",
+    "Country": "China",
+    "Lab": "",
+    "Institute": "Jiangsu University",
+    "Contributors": "Zhang Yue; Qian Mengyuan",
+    "PubMed_IDs": "",
+    "Supplementary_Size": "N/A",
+    "Summary": "Systemic sclerosis (SSc) is a rare chronic autoimmune disorder with progressive skin and internal organ fibrosis. Umbilical cord-derived mesenchymal stromal cells (MSCs) therapy, as a promising candidate for SSc, needs to be further improved. Here, novel engineered MSC aggregates pre-activated with human E/N-cadherin fusion protein (hE/N-cad-Fc) modified surfaces and interleukin-6 (IL-6) for SSc treatment are presented and referred to as three-dimensional (3D)-E/NIL6-MSCs. Attributing to the pre-activation of hE/N-cad-Fc and IL-6, 3D-E/NIL6-MSCs exhibited enhanced cellular cohesion and remarkable immunosuppressive capabilities in vitro. It is demonstrated that intravenous injection of 3D-E/NIL6-MSCs alleviated bleomycin-induced skin fibrosis in mice by diminishing macrophages and T cells infiltration in the skin and lungs, suppressing the proportion of circulating inflammatory CD4+ T cells subpopulations, and enhancing the proportion of circulating Treg cells. It is believed that the transplantation of 3D-E/NIL6-MSCs will provide a promising strategy for SSc therapy and expand the clinical utilization of MSCs.",
+    "Overall_Design": "To further understand the functional advantage of the 3D-E/NIL6-MSCs over the 3D-MSCs and the normal MSCs, we conducted RNA-seq analysis to uncover potential enhancements in therapeutic functions.",
+    "AI_Summary_CN": "",
+    "AI_Summary": "",
+    "GEO_Link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283508",
+    "Submission_Date": "2026/12/05"
+  },
+  {
     "Accession": "GSE330075",
     "Title": "A transcriptome atlas of inflammatory skin diseases and disease stratification on cytokine signatures",
     "Organism": "Homo sapiens",
