@@ -1,5 +1,25 @@
 [
   {
+    "Accession": "GSE350569",
+    "Title": "Anti-IL-11 antibody treatment in bleomycin-induced mouse dermal fibrosis",
+    "Organism": "Mus musculus",
+    "Data_Type": "bulk RNA-seq",
+    "Sample_Count": 9,
+    "Platform": "34290",
+    "Country": "China",
+    "Lab": "",
+    "Institute": "Shanghai Ninth Peopleâs Hospital, Shanghai Jiao Tong University School of Medicine",
+    "Contributors": "Zhang Hanrui; Wang Zixin; Wang Rongjuan; Wang Shuang; Huang Xin; Zan Tao",
+    "PubMed_IDs": "",
+    "Supplementary_Size": "N/A",
+    "Summary": "This study examines the transcriptional effects of an interleukin-11-neutralizing antibody in bleomycin-induced dermal fibrosis. Bulk RNA sequencing was performed on dorsal skin from bleomycin-challenged mice, bleomycin-challenged mice treated with a mouse IgG control, and bleomycin-challenged mice treated with anti-IL-11 antibody. The dataset was generated to determine whether IL-11 neutralization reverses fibrosis-associated transcriptional programs.",
+    "Overall_Design": "Nine dorsal-skin samples from male C57BL/6 mice were analyzed by bulk RNA sequencing, with three independent biological replicates in each of three groups: bleomycin (BLM), BLM plus mouse IgG control, and BLM plus anti-IL-11 antibody.",
+    "AI_Summary_CN": "",
+    "AI_Summary": "",
+    "GEO_Link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE350569",
+    "Submission_Date": "2026/12/06"
+  },
+  {
     "Accession": "GSE283508",
     "Title": "The Aggregates of Mesenchymal stromal cell pre-activated with IL-6 and E/N-cadherin Enhanced Therapeutic Efficacy in Bleomycin-induced Skin Fibrosis",
     "Organism": "Homo sapiens",
