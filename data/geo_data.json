@@ -1,5 +1,25 @@
 [
   {
+    "Accession": "GSE359696",
+    "Title": "Single-dose delivery of H2 relaxin-encoding circular RNA sustains local protein expression and attenuates pulmonary and cutaneous fibrosis",
+    "Organism": "Mus musculus",
+    "Data_Type": "bulk RNA-seq",
+    "Sample_Count": 5,
+    "Platform": "34290",
+    "Country": "China",
+    "Lab": "",
+    "Institute": "Dermatology Hospital of Southern Medical University",
+    "Contributors": "",
+    "PubMed_IDs": "",
+    "Supplementary_Size": "N/A",
+    "Summary": "Fibrotic diseases impose a substantial global health burden and contribute to progressive organ dysfunction and mortality. While recombinant human H2 Relaxin exhibits potent antifibrotic activity, its clinical utility is limited by a short half-life requiring frequent administration. To overcome this, we developed a circular RNA-based lipid nanoparticle formulation, LNP-circRLN2, enabling sustained expression of H2 Relaxin. In vitro, LNP-circRLN2 effectively suppressed fibroblast proliferation, migration, and contractility. In murine models of bleomycin-induced pulmonary fibrosis and skin fibrosis, a single dose of LNP-circRLN2 produced durable therapeutic effects lasting ≥7 days, significantly reducing fibroblast accumulation, collagen deposition, phospho-SMAD2 levels, and inflammatory infiltration, while enhancing vascular density. Under the tested single-dose conditions, LNP-circRLN2 produced greater antifibrotic effects than recombinant H2 relaxin and LNP-linRLN2, supporting its potential as a sustained local therapeutic strategy. Taken together, these findings establish LNP-circRLN2 as a non-viral circular RNA therapeutic strategy for durable H2 Relaxin expression and long-acting treatment of fibrotic disease.",
+    "Overall_Design": "Total RNA extracted from mouse lung tissue (FFPE); rRNA depletion, strand-specific RNA-seq, paired-end sequencing",
+    "AI_Summary_CN": "",
+    "AI_Summary": "",
+    "GEO_Link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE359696",
+    "Submission_Date": "2026/12/17"
+  },
+  {
     "Accession": "GSE294429",
     "Title": "Identification of novel fibroblast subsets in systemic sclerosis [CD9_MEF_Bulk_Submission]",
     "Organism": "Mus musculus",
