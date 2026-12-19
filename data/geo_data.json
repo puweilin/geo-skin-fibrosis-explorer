@@ -1,5 +1,25 @@
 [
   {
+    "Accession": "GSE361224",
+    "Title": "Transcriptomic profiling of endomyocardial biopsies from patients with systemic sclerosis-associated primary heart involvement and dilated cardiomyopathy",
+    "Organism": "Homo sapiens",
+    "Data_Type": "bulk RNA-seq",
+    "Sample_Count": 8,
+    "Platform": "24676",
+    "Country": "Japan",
+    "Lab": "",
+    "Institute": "Nippon Medical School",
+    "Contributors": "Isomura Yohei; Nakano Yoshio; Kubota Yoshiaki; Saito Tsunenori; Noma Satsuki; Miyazaki Kai; Shintani-Domoto Yukako; Asai Kuniya; Miyazaki Satoru; Yamamoto Hayashi; Kuwana Masataka",
+    "PubMed_IDs": "42256625",
+    "Supplementary_Size": "N/A",
+    "Summary": "Primary heart involvement (pHI) is a major driver of morbidity and mortality in systemic sclerosis (SSc), but the myocardial transcriptomic landscape remains largely unexplored. We performed whole RNA sequencing of right ventricular endomyocardial biopsy specimens from patients with SSc-pHI and from patients with dilated cardiomyopathy (DCM) as disease controls. Compared with DCM, SSc myocardium showed suppression of mitochondrial energy metabolism pathways, including oxidative phosphorylation, fatty acid beta-oxidation and the tricarboxylic acid cycle, activation of autophagy-related pathways and enrichment of an M1-like macrophage signature.",
+    "Overall_Design": "Endomyocardial biopsy specimens obtained from the right ventricle of 4 patients with SSc-pHI and 4 patients with DCM were subjected to RNA sequencing (SMART-Seq v4 Ultra Low Input RNA Kit and Nextera XT DNA Library Prep Kit; Illumina NovaSeq 6000, 150 bp paired-end). Differential gene expression between SSc and DCM was assessed with DESeq2.",
+    "AI_Summary_CN": "",
+    "AI_Summary": "",
+    "GEO_Link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE361224",
+    "Submission_Date": "2026/12/18"
+  },
+  {
     "Accession": "GSE359696",
     "Title": "Single-dose delivery of H2 relaxin-encoding circular RNA sustains local protein expression and attenuates pulmonary and cutaneous fibrosis",
     "Organism": "Mus musculus",
